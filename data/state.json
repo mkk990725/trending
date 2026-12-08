@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "weekly": [
-    {
-      "name": "anthropics/formal-math",
-      "url": "https://github.com/anthropics/formal-math",
-      "description": "暂无项目简介"
-    },
     {
       "name": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
     },
     {
-      "name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI"
+      "name": "anthropics/formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "description": "暂无项目简介"
+    },
+    {
+      "name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
     }
   ],
   "monthly": [
