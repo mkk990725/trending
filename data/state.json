@@ -1,11 +1,6 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "weekly": [
-    {
-      "name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI"
-    },
     {
       "name": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
@@ -15,6 +10,11 @@
       "name": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell"
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI"
     }
   ],
   "monthly": [
