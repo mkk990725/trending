@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "weekly": [
     {
       "name": "magnitudedev/magnitude",
@@ -12,9 +12,9 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell"
     },
     {
-      "name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI"
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team"
     }
   ],
   "monthly": [
